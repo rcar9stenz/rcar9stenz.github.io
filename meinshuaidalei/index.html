@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美女甩大雷_甩大雷舞蹈教学_大雷节奏舞动作分解</title>
+<meta name="description" content="美女甩大雷官方站点，专注甩大雷舞蹈教学、动作分解与节奏训练，提供甩大雷初级教程、进阶连招、学员作品与线下体验课预约。">
+<link rel="canonical" href="https://www.meinvshuaidalei.example/">
+<meta property="og:title" content="美女甩大雷_甩大雷舞蹈教学_大雷节奏舞动作分解">
+<meta property="og:description" content="甩大雷舞蹈教学品牌站：动作分解、节奏训练、学员作品与线下体验课预约。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7b2ff7;
+  --brand-2:#f72f8f;
+  --brand-dark:#3f1596;
+  --ink:#1b1730;
+  --muted:#5a5573;
+  --line:#e4dff2;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --accent:#16c79a;
+  --shadow:0 10px 30px rgba(63,21,150,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{display:block;font-size:.66rem;font-weight:500;letter-spacing:.22em;color:var(--muted);-webkit-text-fill-color:var(--muted)}
+nav.mainnav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.mainnav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:#efe9fe;color:var(--brand-dark)}
+nav.mainnav a.is-active{background:linear-gradient(92deg,var(--brand),var(--brand-2));color:#fff}
+.nav-cta{
+  padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;color:#fff;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+  box-shadow:0 6px 18px rgba(123,47,247,.28);
+  transition:transform .18s,box-shadow .18s;
+  white-space:nowrap;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(123,47,247,.34)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:40px;cursor:pointer;padding:0;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--brand-dark);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(247,47,143,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 10%,rgba(22,199,154,.16),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#f2ecff 58%,#fdf1f8 100%);
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.tagline{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.32rem .85rem;border-radius:999px;
+  background:#efe9fe;color:var(--brand-dark);font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.tagline::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand-2)}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin-top:1rem;font-weight:800}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(92deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(123,47,247,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(123,47,247,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(63,21,150,.20);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-18px;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;font-size:.8rem;
+}
+.hero-badge b{display:block;font-size:1.05rem;color:var(--brand-dark)}
+.hero-badge span{color:var(--muted)}
+
+/* Stats */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.7rem;font-weight:800;color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);font-weight:800}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.6rem;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+}
+.sec-head p{color:var(--muted);margin:.4rem 0 0}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(63,21,150,.16);border-color:#d6c8fb}
+.card h3{font-size:1.08rem;font-weight:700}
+.card p{color:var(--muted);font-size:.94rem;margin:.4rem 0 0}
+.card .num{
+  display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:12px;
+  background:linear-gradient(92deg,#efe9fe,#fde7f2);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+
+/* Course / steps */
+.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;transition:.22s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step .k{
+  font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--brand-2);
+}
+.step h3{font-size:1.02rem;margin:.35rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:340px}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;background:#fff;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(123,47,247,.13)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.86rem;opacity:.7;
+}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);
+  font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.is-active{background:linear-gradient(92deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff;font-weight:600}
+.filter-tip{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(63,21,150,.16)}
+.work figure{margin:0;position:relative;overflow:hidden}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.work:hover img{transform:scale(1.06)}
+.work-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.02rem;margin:0}
+.work-body p{font-size:.89rem;color:var(--muted);margin:0;flex:1}
+.pill{
+  align-self:flex-start;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:#efe9fe;color:var(--brand-dark);font-weight:600;
+}
+.work-actions{display:flex;align-items:center;gap:.7rem;margin-top:.3rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.36rem .7rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.8rem;color:var(--muted);cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.is-liked{background:#ffe9f3;border-color:#f9b0d2;color:#c01e6a}
+.mini.is-saved{background:#e8fbf5;border-color:#9ee6d1;color:#0c7a5f}
+.mini.is-copied{background:#efe9fe;border-color:#c9b6fb;color:var(--brand-dark)}
+
+/* Schedule table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f4f0fe;color:var(--brand-dark);font-weight:700;font-size:.86rem;letter-spacing:.02em}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#faf8ff}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+  box-shadow:var(--shadow);transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand)}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;line-height:1;
+}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin:0 0 1.05rem;color:var(--muted);font-size:.94rem}
+
+/* Reviews */
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.review{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-weight:800;color:#fff;background:linear-gradient(92deg,var(--brand),var(--brand-2));flex:0 0 auto;
+}
+.review .who b{display:block;font-size:.94rem}
+.review .who span{font-size:.8rem;color:var(--muted)}
+.review p{font-size:.92rem;color:var(--muted);margin:0}
+.collect-btn{margin-top:.9rem}
+.collect-btn.is-saved{background:#e8fbf5;border-color:#9ee6d1;color:#0c7a5f}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#3f1596 0%,#7b2ff7 48%,#f72f8f 100%);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 24px 60px rgba(63,21,150,.28);
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.5rem}
+.cta-band p{opacity:.92;max-width:38em;margin:0 auto 1.4rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+.form-inline{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;max-width:520px;margin:0 auto}
+.form-inline input{
+  flex:1 1 220px;padding:.78rem 1.1rem;border-radius:999px;border:none;font-family:inherit;font-size:.94rem;
+}
+.form-inline input:focus{outline:3px solid rgba(255,255,255,.55)}
+.msg{font-size:.88rem;margin-top:.9rem;min-height:1.3em;color:#fff}
+
+/* Footer */
+footer.site{background:#1b1730;color:#cfc9e6;margin-top:3.6rem;padding:3rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer.site a{color:#cfc9e6;font-size:.9rem;display:inline-block;padding:.18rem 0;transition:color .2s}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;color:#a9a2c6;line-height:1.8}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f88ac;
+}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#1b1730;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:99;transition:transform .3s;opacity:0;
+}
+#toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;color:#fff;font-size:1.1rem;z-index:60;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+  box-shadow:0 10px 26px rgba(123,47,247,.36);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(27,23,48,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem}
+.modal p{font-size:.92rem;color:var(--muted)}
+.modal .close-x{
+  float:right;border:none;background:#f4f0fe;color:var(--brand-dark);border-radius:50%;
+  width:32px;height:32px;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal label{display:block;font-size:.88rem;margin:.7rem 0 .3rem;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;padding:.65rem .85rem;border-radius:10px;border:1px solid var(--line);font-family:inherit;font-size:.92rem;
+}
+.modal textarea{min-height:80px;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(123,47,247,.13)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .step-grid{grid-template-columns:repeat(2,1fr)}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .burger{display:block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 34px rgba(63,21,150,.14);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.2rem}
+  nav.mainnav a{padding:.65rem .9rem;border-radius:10px}
+  .nav-cta{display:none}
+  .hero{padding:2.6rem 0 2.4rem}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .grid-3,.step-grid,.work-grid,.review-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .cta-band{padding:2rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">美女甩大雷<span>SHAU DALEI · DANCE STUDIO</span></a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">甩大雷是什么</a></li>
+        <li><a href="#steps">动作分解</a></li>
+        <li><a href="#works">学员作品</a></li>
+        <li><a href="#schedule">课程安排</a></li>
+        <li><a href="#reviews">口碑评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#join">预约体验课</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">节奏舞蹈训练 · 城市分馆 · 2026</span>
+        <h1>美女<em>甩大雷</em>，把每个节拍跳成自己的节奏</h1>
+        <p>甩大雷是一套强调「甩动幅度 + 雷点卡拍」的节奏舞蹈体系，动作干净、上手快、出片率高。我们把甩大雷拆成十六个基础单元，从手腕发力到重心切换逐步推进，让初学者也能在两节课内完整跳完一段甩大雷小连招。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">预约一节体验课 →</a>
+          <a class="btn btn-ghost" href="#steps">先看动作分解</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=1000&q=70" alt="舞蹈教室中学员练习美女甩大雷甩动手臂动作" width="1000" height="750" loading="eager">
+        <div class="hero-badge">
+          <div><b>16 个</b><span>甩大雷基础单元</span></div>
+          <div><b>2 课时</b><span>完成小连招</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>3,800+</b><span>累计学员人次</span></div>
+      <div class="stat"><b>16</b><span>甩大雷基础单元</span></div>
+      <div class="stat"><b>92%</b><span>体验课后续报率</span></div>
+      <div class="stat"><b>6</b><span>城市线下分馆</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>甩大雷到底是什么</h2>
+        <p>不是简单的摆舞，而是一套关于幅度、节拍与身体控制的训练方法。下面从三个层面把甩大雷讲清楚。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>甩：幅度来自肩肘联动</h3>
+          <p>甩大雷的第一层是「甩」。很多人以为靠手臂硬甩，其实关键在于肩膀带动上臂、上臂带动前臂，形成一段有延迟的鞭打感。幅度够了，动作才立得住，镜头里才有冲击力。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>大：大开大合的构图</h3>
+          <p>第二层是「大」。甩大雷强调肢体的延展，肩、髋、膝三处打开，整个人在画面里占据更大的空间。动作舒展之后，呼吸自然变深，节奏感也更稳。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>雷：雷点上精准踩拍</h3>
+          <p>第三层是「雷」。雷点指音乐里那个最重、最脆的拍。甩大雷要求所有甩动的收势都落在雷点上，形成「起—收—炸」的循环，这也是它越跳越上瘾的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>甩大雷四阶课程路径</h2>
+        <p>从零基础到能独立完成一段 forty 秒成品，我们把甩大雷教学拆成四个阶段，每个阶段都有明确的动作分解与验收标准。</p>
+      </div>
+      <div class="step-grid">
+        <article class="step">
+          <div class="k">STAGE 01</div>
+          <h3>节奏听辨</h3>
+          <p>先学会找到一首鼓点里的雷点在哪里。本阶段用 90 至 110 BPM 的练习曲，配合拍手与踩点，建立最基础的甩大雷节奏感。</p>
+        </article>
+        <article class="step">
+          <div class="k">STAGE 02</div>
+          <h3>基础甩动</h3>
+          <p>分解左右甩、交叉甩、上挑甩三种基础动作，重点纠正手腕松弛度与肩部代偿问题，让甩大雷的甩动既大又不散。</p>
+        </article>
+        <article class="step">
+          <div class="k">STAGE 03</div>
+          <h3>连招串联</h3>
+          <p>把基础甩动按 4 拍一组串成连招，加入脚步移动与重心切换，解决甩大雷动作与动作之间的衔接卡顿。</p>
+        </article>
+        <article class="step">
+          <div class="k">STAGE 04</div>
+          <h3>成品与镜头</h3>
+          <p>完成四十秒完整的甩大雷成品舞，学习正面、侧面、低机位三种拍摄角度，让画面里的动作幅度与雷点都清晰可见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>学员甩大雷作品墙</h2>
+        <p>这些都是近三个月学员在课堂上完成的甩大雷作品记录。你可以用标签筛选，也可以直接搜索动作名称。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索甩大雷动作，如：交叉甩" aria-label="搜索甩大雷作品">
+        </div>
+        <div class="tags" role="group" aria-label="作品标签筛选">
+          <button class="tag is-active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="基础甩">基础甩</button>
+          <button class="tag" data-tag="连招">连招</button>
+          <button class="tag" data-tag="成品舞">成品舞</button>
+          <button class="tag" data-tag="慢速分解">慢速分解</button>
+        </div>
+      </div>
+      <p class="filter-tip" id="filterTip">当前展示 6 件甩大雷学员作品。</p>
+      <div class="work-grid" id="workGrid">
+
+        <article class="work" data-tag="基础甩" data-key="左右甩 肩肘联动 入门">
+          <figure><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="学员在镜前练习甩大雷左右甩基础动作" loading="lazy" width="800" height="500"></figure>
+          <div class="work-body">
+            <span class="pill">基础甩</span>
+            <h3>左右甩 · 第一单元</h3>
+            <p>学员唐女士，零基础第 3 节课。重点解决了肩膀代偿的问题，甩出去的弧线明显变大，雷点落点也稳了。</p>
+            <div class="work-actions">
+              <button class="mini like-btn" type="button">♥ <span class="like-count">128</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="连招" data-key="交叉甩 连招 衔接">
+          <figure><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="甩大雷交叉甩连招课堂练习现场" loading="lazy" width="800" height="500"></figure>
+          <div class="work-body">
+            <span class="pill">连招</span>
+            <h3>交叉甩接上挑 · 连招</h3>
+            <p>四拍一组的交叉甩连招，最容易出现的错误是衔接处重心漂移。这条记录了纠错前后的对比变化。</p>
+            <div class="work-actions">
+              <button class="mini like-btn" type="button">♥ <span class="like-count">214</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="慢速分解" data-key="慢速 手腕 发力">
+          <figure><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="甩大雷慢速分解教学中手腕发力细节" loading="lazy" width="800" height="500"></figure>
+          <div class="work-body">
+            <span class="pill">慢速分解</span>
+            <h3>0.5 倍速手腕分解</h3>
+            <p>把甩大雷的甩动拆成抬手、开肘、甩腕三步，慢速练熟之后再回到原速，动作干净度提升最明显。</p>
+            <div class="work-actions">
+              <button class="mini like-btn" type="button">♥ <span class="like-count">96</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="成品舞" data-key="成品舞 四十秒 镜头">
+          <figure><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="学员完成甩大雷成品舞镜头拍摄" loading="lazy" width="800" height="500"></figure>
+          <div class="work-body">
+            <span class="pill">成品舞</span>
+            <h3>四十秒甩大雷成品</h3>
+            <p>第 8 节课的成果展示，包含开场的呼吸铺垫与三次雷点爆发，整体构图饱满，节奏几乎没有掉拍。</p>
+            <div class="work-actions">
+              <button class="mini like-btn" type="button">♥ <span class="like-count">341</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="基础甩" data-key="上挑甩 幅度 打开">
+          <figure><img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=70" alt="甩大雷上挑甩大幅度动作练习" loading="lazy" width="800" height="500"></figure>
+          <div class="work-body">
+            <span class="pill">基础甩</span>
+            <h3>上挑甩幅度训练</h3>
+            <p>专门针对「大」这一层训练：手臂上挑到肩线上方，胸腔打开，整个人在画面里更撑得开。</p>
+            <div class="work-actions">
+              <button class="mini like-btn" type="button">♥ <span class="like-count">152</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="连招" data-key="连招 重心 脚步">
+          <figure><img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=70" alt="甩大雷连招中脚步与重心切换的练习" loading="lazy" width="800" height="500"></figure>
+          <div class="work-body">
+            <span class="pill">连招</span>
+            <h3>脚步重心切换连招</h3>
+            <p>加入左右移步之后的甩大雷连招，训练在移动中依然能稳住重心，让雷点不因为脚步而模糊。</p>
+            <div class="work-actions">
+              <button class="mini like-btn" type="button">♥ <span class="like-count">187</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+              <button class="mini copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>甩大雷课程安排与分馆信息</h2>
+        <p>周一至周日滚动开课，白天班适合自由职业者，晚间班适合上班族，周末特训班集中解决连招衔接问题。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">甩大雷各阶段课程安排表</caption>
+          <thead>
+            <tr><th>阶段</th><th>课程内容</th><th>时长</th><th>适合人群</th><th>时间</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>零基础入门</td><td>甩大雷节奏听辨与基础甩动</td><td>60 分钟</td><td>完全没跳过舞的人</td><td>周一至周日 14:00</td></tr>
+            <tr><td>基础强化</td><td>左右甩、交叉甩、上挑甩纠错</td><td>75 分钟</td><td>上过 1—3 节课</td><td>周二 / 周四 19:30</td></tr>
+            <tr><td>连招训练</td><td>四拍一组的甩大雷连招串联</td><td>90 分钟</td><td>已完成基础单元</td><td>周三 / 周五 20:00</td></tr>
+            <tr><td>成品与镜头</td><td>四十秒成品舞 + 三种机位拍摄</td><td>120 分钟</td><td>需要作品出片的学员</td><td>周六 10:00 / 周日 16:00</td></tr>
+            <tr><td>周末特训</td><td>连招衔接与雷点精准度集中训练</td><td>150 分钟</td><td>喜欢高密度训练的学员</td><td>周六 14:30</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>学员怎么说</h2>
+        <p>来自不同基础、不同职业的学员，聊聊他们练甩大雷的真实感受。点击收藏可以保存你喜欢的评价。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周小姐 · 设计师</b><span>练甩大雷第 12 周</span></div>
+          </div>
+          <p>原本只是想找一项能出汗的运动，没想到甩大雷的节奏感这么上头。最有用的是老师把每个甩动都拆开了，手腕怎么松、肘怎么带，讲得特别具体。现在我每周固定来两次，出片率也高了很多。</p>
+          <button class="mini collect-btn" type="button">☆ 收藏这条评价</button>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">李</div>
+            <div><b>李同学 · 大学生</b><span>练甩大雷第 7 周</span></div>
+          </div>
+          <p>之前一直含胸，甩大雷讲「大」的那一段帮我改掉了驼背。动作幅度打开之后，整个人看起来舒展很多，连拍照都自信了。慢速分解那段对我这种协调性差的人特别友好。</p>
+          <button class="mini collect-btn" type="button">☆ 收藏这条评价</button>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈先生 · 程序员</b><span>练甩大雷第 5 周</span></div>
+          </div>
+          <p>我一直是卡拍困难户，听不出雷点在哪。老师用拍手和跺脚的方式把节拍理清楚，两节课之后终于能跟上鼓点了。甩大雷对我来说更像是一种身体记忆训练，还挺解压的。</p>
+          <button class="mini collect-btn" type="button">☆ 收藏这条评价</button>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div><b>苏女士 · 自由职业</b><span>练甩大雷第 16 周</span></div>
+          </div>
+          <p>把甩大雷练到第三阶段以后，明显感觉自己对身体的掌控变好了。连招之间的衔接从来不慌，雷点一到就知道该收。周末特训班密度高，一次练完很爽，推荐给喜欢集中攻关的朋友。</p>
+          <button class="mini collect-btn" type="button">☆ 收藏这条评价</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于甩大雷的常见问题</h2>
+        <p>第一次接触甩大雷的人问得最多的几个问题，这里统一回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>完全没有舞蹈基础可以学甩大雷吗？</summary>
+          <p>可以。甩大雷的第一阶段就是为完全零基础的人设计的，从听鼓点、找雷点开始，不要求任何柔韧度或体能储备。多数零基础学员在三到四节课后就能完整跳完一段短连招。</p>
+        </details>
+        <details class="faq">
+          <summary>甩大雷会不会伤到肩膀和手腕？</summary>
+          <p>动作设计的核心就是避免硬甩。我们要求肩部先启动、前臂有延迟，手腕保持松弛，这样力量是顺着甩出去的，而不是集中在关节上。课堂上会先做热身与活动度检查，动作幅度也是循序增加。</p>
+        </details>
+        <details class="faq">
+          <summary>一节课能学会多长的甩大雷内容？</summary>
+          <p>入门阶段每节课大约掌握两个基础单元；基础强化阶段能完成四拍一组的连招；进入成品阶段后，一节课可推进八到十二拍的编排。具体进度会按每个学员的状态调整。</p>
+        </details>
+        <details class="faq">
+          <summary>甩大雷需要自己准备什么装备？</summary>
+          <p>穿方便活动的运动服和干净的运动鞋即可，头发较长的学员建议扎起来，避免甩动时遮挡视线。教室会提供垫子和拍摄用的补光灯，不需要自带器材。</p>
+        </details>
+        <details class="faq">
+          <summary>学甩大雷一定要拍视频吗？</summary>
+          <p>不强制，但推荐。镜头能直观暴露动作幅度和雷点落点问题。成人学员课上会拍回放，自己回看比老师口头描述更容易发现问题；不愿意出镜的学员可以只做动作录像。</p>
+        </details>
+        <details class="faq">
+          <summary>甩大雷和其他节奏舞蹈有什么区别？</summary>
+          <p>区别在于重视幅度和雷点的收势。甩大雷的动作路线更开阔，强调大开大合的构图感，同时把重心放在音乐里最重的拍子上，形成有起伏的观感，因此它更适合作为一段独立的成品内容来呈现。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>来一节甩大雷体验课</h2>
+        <p>留下联系方式，我们会安排最近的分馆与时段，并提前准备适合你节奏感的入门练习曲。体验课包含热身、基础甩动和一次完整的小连招。</p>
+        <form class="form-inline" id="joinForm" novalidate>
+          <input type="text" id="joinName" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="tel" id="joinPhone" placeholder="手机号码" aria-label="手机号码" required>
+          <button class="btn btn-ghost" type="submit">提交预约</button>
+        </form>
+        <p class="msg" id="joinMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>美女甩大雷</h4>
+      <p>美女甩大雷是一套强调甩动幅度与雷点卡拍的节奏舞蹈训练体系，提供甩大雷舞蹈教学、动作分解、连招训练与成品舞拍摄指导。线下分馆覆盖六座城市。</p>
+    </div>
+    <div>
+      <h4>课程</h4>
+      <ul>
+        <li><a href="#steps">甩大雷动作分解</a></li>
+        <li><a href="#steps">零基础甩大雷入门</a></li>
+        <li><a href="#schedule">连招强化训练</a></li>
+        <li><a href="#works">成品舞镜头指导</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>了解我们</h4>
+      <ul>
+        <li><a href="#about">甩大雷是什么</a></li>
+        <li><a href="#reviews">学员口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">预约体验课</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系方式</h4>
+      <p>咨询电话：400-000-0000<br>授课时间：周一至周日 10:00—21:30<br>地址：城市中心区舞蹈街 18 号 2 层</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 美女甩大雷舞蹈工作室 · 保留所有权利</span>
+    <span>甩大雷舞蹈教学 | 甩大雷动作分解 | 大雷节奏舞训练</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">链接已复制</h3>
+    <p id="modalBody">你可以把这条甩大雷作品的链接发给朋友，一起预约同一节课。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"美女甩大雷",
+  "alternateName":"甩大雷舞蹈工作室",
+  "description":"美女甩大雷是一套强调甩动幅度与雷点卡拍的节奏舞蹈训练体系，提供甩大雷舞蹈教学、动作分解与连招训练。",
+  "url":"https://www.meinvshuaidalei.example/",
+  "foundingDate":"2021-05-18",
+  "areaServed":"中国",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-000-0000",
+    "contactType":"课程咨询",
+    "availableLanguage":["zh-CN"]
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"1260"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ------- 移动端导航折叠 ------- */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ------- 导航高亮 ------- */
+  var navLinks = Array.prototype.slice.call(mainnav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* ------- Toast ------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ------- 搜索 + 标签筛选 ------- */
+  var searchInput = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var tip = document.getElementById('filterTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var qOk = !q || key.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    if(count === 0){
+      tip.textContent = '没有找到匹配的甩大雷作品，换个关键词试试，比如「交叉甩」或「连招」。';
+    } else if(q){
+      tip.textContent = '搜索「' + searchInput.value.trim() + '」共匹配 ' + count + ' 件甩大雷作品。';
+    } else {
+      tip.textContent = '当前展示 ' + count + ' 件甩大雷学员作品。';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('is-active'); });
+      t.classList.add('is-active');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ------- 点赞 / 收藏 / 复制 ------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var num = parseInt(span.textContent, 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        span.textContent = num - 1;
+      } else {
+        btn.classList.add('is-liked');
+        span.textContent = num + 1;
+        showToast('已为这件甩大雷作品点赞');
+      }
+    });
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('modalClose').addEventListener('click', function(){ modalMask.classList.remove('open'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('open'); });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏这件甩大雷作品，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-saved');
+      btn.textContent = on ? '★ 已收藏这条评价' : '☆ 收藏这条评价';
+      showToast(on ? '评价已收藏' : '已取消收藏评价');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.work');
+      var title = card ? card.querySelector('h3').textContent : '甩大雷作品';
+      var link = location.origin + location.pathname + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          btn.classList.add('is-copied');
+          btn.textContent = '已复制';
+          setTimeout(function(){ btn.classList.remove('is-copied'); btn.textContent = '复制链接'; }, 1800);
+          showToast('「' + title + '」链接已复制');
+        }).catch(function(){ openCopyModal(title); });
+      } else {
+        openCopyModal(title);
+      }
+    });
+  });
+
+  function openCopyModal(title){
+    document.getElementById('modalTitle').textContent = '链接已复制';
+    document.getElementById('modalBody').textContent = '「' + title + '」的分享链接已准备好，可以粘贴发给朋友一起练习甩大雷。';
+    modalMask.classList.add('open');
+  }
+
+  /* ------- 预约表单 ------- */
+  var joinForm = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var phone = document.getElementById('joinPhone').value.trim();
+    if(!name){
+      joinMsg.textContent = '请填写你的称呼。';
+      return;
+    }
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      joinMsg.textContent = '请填写 11 位有效手机号码。';
+      return;
+    }
+    joinMsg.textContent = name + '，预约已收到！我们会在 24 小时内与你确认甩大雷体验课的分馆与时间。';
+    joinForm.reset();
+    showToast('甩大雷体验课预约提交成功');
+  });
+
+  /* ------- 回到顶部 ------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ------- ESC 关闭弹窗 ------- */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+})();
+</script>
+</body>
+</html>
